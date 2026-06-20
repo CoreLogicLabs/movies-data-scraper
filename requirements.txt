@@ -1,0 +1,9 @@
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+pandas>=2.0.0
+lxml>=4.9.0
+
+# Optional: only needed behind a TLS-inspecting (corporate) proxy, so that
+# certificate verification uses the OS trust store. Safe to omit on a normal
+# connection -- the scraper falls back to certifi automatically.
+truststore>=0.9.0; python_version >= "3.10"
